@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <rect width="480" height="320" rx="20" fill="#F2E8DC"/>
+  <circle cx="385" cy="78" r="46" fill="#E6CCB2" opacity="0.7"/>
+  <circle cx="90" cy="255" r="58" fill="#DDB892" opacity="0.45"/>
+  <!-- Pile de livres -->
+  <rect x="64" y="218" width="168" height="32" rx="6" fill="#7F4F24"/>
+  <rect x="76" y="226" width="144" height="6" rx="3" fill="#DDB892" opacity="0.6"/>
+  <rect x="82" y="184" width="146" height="32" rx="6" fill="#9C6644"/>
+  <rect x="94" y="192" width="110" height="6" rx="3" fill="#FAF7F2" opacity="0.7"/>
+  <rect x="74" y="152" width="132" height="30" rx="6" fill="#3D5A45"/>
+  <rect x="88" y="160" width="90" height="5" rx="2.5" fill="#E6CCB2" opacity="0.8"/>
+  <!-- Tasse de café -->
+  <path d="M278 168 h102 v54 a44 44 0 0 1 -44 44 h-14 a44 44 0 0 1 -44 -44 z" fill="#FFFFFF" stroke="#582F0E" stroke-width="5"/>
+  <path d="M380 184 h16 a20 20 0 0 1 0 40 h-16" fill="none" stroke="#582F0E" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="329" cy="168" rx="51" ry="12" fill="#6F4E37" stroke="#582F0E" stroke-width="4"/>
+  <rect x="260" y="264" width="138" height="12" rx="6" fill="#B08968"/>
+  <!-- Vapeur -->
+  <path d="M308 144 c-8 -16 8 -24 0 -40" fill="none" stroke="#9C6644" stroke-width="4" stroke-linecap="round"/>
+  <path d="M332 140 c-8 -16 8 -24 0 -40" fill="none" stroke="#9C6644" stroke-width="4" stroke-linecap="round"/>
+  <path d="M356 144 c-8 -16 8 -24 0 -40" fill="none" stroke="#9C6644" stroke-width="4" stroke-linecap="round"/>
+</svg>

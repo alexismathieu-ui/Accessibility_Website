@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" rx="12" fill="#2D4739"/>
+  <circle cx="240" cy="60" r="32" fill="#E9C46A" opacity="0.85"/>
+  <path d="M0 150 Q80 110 160 145 T320 135 L320 200 L0 200 Z" fill="#4F775A"/>
+  <path d="M40 160 Q120 130 210 160 T320 155 L320 200 L0 200 Z" fill="#1E3328"/>
+  <text x="24" y="64" fill="#FAF7F2" font-family="Georgia, serif" font-size="22" font-weight="bold">Les Jardins</text>
+  <text x="24" y="92" fill="#E9C46A" font-family="Georgia, serif" font-size="20">d'Hiver</text>
+</svg>

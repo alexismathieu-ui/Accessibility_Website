@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Tasse &amp; la Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html">La Tasse &amp; la Page</a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html">Accueil</a></li>
+            <li><a class="nav-link" href="./contact.html" aria-current="page">Contact</a></li>
+            <li><a class="nav-link" href="./accessibilite.html">Accessibilité</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu-principal" class="container">
+      <h1>Nous contacter</h1>
+      <p class="hero-lead">
+        Une commande de livre, une question sur nos rencontres littéraires ou une privatisation du
+        salon de café ? Écrivez-nous ci-dessous.
+      </p>
+
+      <div class="contact-layout">
+        <section class="panel" aria-labelledby="formulaire-titre">
+          <h2 id="formulaire-titre">Envoyer un message</h2>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nom et prénom <span class="required-star">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Votre adresse e-mail *"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Objet de votre demande</label>
+              <select id="subject" name="subject">
+                <option value="commande">Commander ou réserver un livre</option>
+                <option value="evenement">S'inscrire à une rencontre littéraire</option>
+                <option value="accessibilite">Signaler un problème d'accessibilité</option>
+                <option value="autre">Autre question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Votre message <span class="required-star">*</span></label>
+              <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+
+            <div class="form-group checkbox-row">
+              <input type="checkbox" id="newsletter" name="newsletter" />
+              <label for="newsletter">
+                Recevoir la lettre mensuelle des coups de cœur de la librairie
+              </label>
+            </div>
+
+            <button class="btn" type="submit">Envoyer le message</button>
+
+            <div id="form-feedback" class="form-feedback" hidden></div>
+          </form>
+        </section>
+
+        <aside class="panel" aria-labelledby="coordonnees-titre">
+          <h2 id="coordonnees-titre">Nos coordonnées</h2>
+          <p>
+            <strong>La Tasse &amp; la Page</strong><br />
+            14 rue des Érables<br />
+            33000 Bordeaux
+          </p>
+          <p>
+            <strong>Téléphone :</strong> <a href="tel:+33556000000">05 56 00 00 00</a><br />
+            <strong>E-mail :</strong>
+            <a href="mailto:bonjour@latasseetlapage.fr">bonjour@latasseetlapage.fr</a>
+          </p>
+          <p class="meta-muted">
+            Accès plain-pied par la rue des Érables, rampe amovible disponible sur simple demande.
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 La Tasse &amp; la Page — 14 rue des Érables, 33000 Bordeaux</p>
+        <ul class="footer-links">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./accessibilite.html">Accessibilité : en cours d'audit</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

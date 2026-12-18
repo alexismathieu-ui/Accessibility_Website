@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accueil — La Tasse &amp; la Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html">La Tasse &amp; la Page</a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html" aria-current="page">Accueil</a></li>
+            <li><a class="nav-link" href="./contact.html">Contact</a></li>
+            <li><a class="nav-link" href="./accessibilite.html">Accessibilité</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu-principal" class="container">
+      <section class="hero" aria-labelledby="hero-titre">
+        <div>
+          <p class="meta-muted">Librairie indépendante &amp; salon de café — Quartier Saint-Michel</p>
+          <h1 id="hero-titre">Un bon livre, un café chaud, un moment pour vous.</h1>
+          <p class="hero-lead">
+            Bienvenue chez <strong>La Tasse &amp; la Page</strong>. Nous sélectionnons chaque mois
+            des romans, essais et albums illustrés à savourer sur place autour d'un espresso ou d'un
+            thé bio.
+          </p>
+          <a class="btn" href="./contact.html">Réserver un ouvrage ou nous écrire</a>
+        </div>
+        <div>
+          <img
+            src="./assets/hero-cafe.svg"
+            alt="Illustration d'une pile de trois livres posée à côté d'une tasse de café fumante"
+            width="480"
+            height="320"
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="coups-de-coeur-titre">
+        <h2 id="coups-de-coeur-titre">Nos coups de cœur du mois</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img
+              src="./assets/livre-jardin.svg"
+              alt="Couverture du roman Les Jardins d'Hiver représentant des collines vertes sous un soleil doré"
+              width="320"
+              height="200"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Les Jardins d'Hiver</h4>
+              <p class="meta-muted">Roman contemporain — Claire Valmont (18,50 €)</p>
+              <p>
+                Une chronique lumineuse sur la renaissance d'une pépinière familiale au cœur d'un
+                village enneigé.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="./assets/livre-etoiles.svg"
+              width="320"
+              height="200"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Carnet des Étoiles</h4>
+              <p class="meta-muted">Essai illustré — Hugo Delacroix (22,00 €)</p>
+              <p>
+                Un guide poétique pour observer les constellations depuis son balcon, accessible dès
+                les premières soirées claires.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="evenement-titre">
+        <h2 id="evenement-titre">Rencontre littéraire à venir</h2>
+        <div class="event-box">
+          <img
+            class="event-icon"
+            src="./assets/motif-feuille.svg"
+            alt=""
+            width="48"
+            height="48"
+          />
+          <div>
+            <p>
+              <strong>Samedi 24 janvier à 16h :</strong> rencontre et séance de dédicaces avec
+              Claire Valmont autour d'une dégustation de chocolat chaud maison. Entrée libre dans la
+              limite des places disponibles.
+            </p>
+            <p>
+              Pour réserver votre place pour cette rencontre,
+              <a href="./contact.html">cliquez ici</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="horaires-titre">
+        <h2 id="horaires-titre">Nos horaires et boissons phares</h2>
+        <div class="table-wrapper">
+          <table>
+            <tr class="table-head-row">
+              <td>Jour</td>
+              <td>Horaires d'ouverture</td>
+              <td>Spécialité du comptoir</td>
+            </tr>
+            <tr>
+              <td>Mardi au vendredi</td>
+              <td>09h30 – 19h00</td>
+              <td>Café filtre de spécialité (3,20 €)</td>
+            </tr>
+            <tr>
+              <td>Samedi</td>
+              <td>10h00 – 19h30</td>
+              <td>Chocolat chaud à l'ancienne (4,50 €)</td>
+            </tr>
+            <tr>
+              <td>Dimanche</td>
+              <td>10h30 – 17h00</td>
+              <td>Thé vert jasmin &amp; part de gâteau (6,50 €)</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 La Tasse &amp; la Page — 14 rue des Érables, 33000 Bordeaux</p>
+        <ul class="footer-links">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./accessibilite.html">Accessibilité : en cours d'audit</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
